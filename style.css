@@ -1,0 +1,101 @@
+
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Student Attendance Management System</title>
+    <link rel="stylesheet" href="style.css">
+</head>
+<body>
+
+<header>
+    <h1>Student Attendance Management System</h1>
+    <p>Manage Student Attendance Easily</p>
+</header>
+
+<div class="container">
+
+    <section class="dashboard">
+        <div class="box">
+            <h2 id="totalStudents">0</h2>
+            <p>Total Students</p>
+        </div>
+
+        <div class="box">
+            <h2 id="presentCount">0</h2>
+            <p>Present Today</p>
+        </div>
+
+        <div class="box">
+            <h2 id="absentCount">0</h2>
+            <p>Absent Today</p>
+        </div>
+    </section>
+
+    <section class="card">
+        <h2>Add Student</h2>
+
+        <input type="text" id="studentName"
+               placeholder="Enter Student Name">
+
+        <input type="text" id="rollNumber"
+               placeholder="Enter Roll Number">
+
+        <input type="text" id="department"
+               placeholder="Enter Department">
+
+        <button onclick="addStudent()">Add Student</button>
+    </section>
+
+    <section class="card">
+        <h2>Mark Attendance</h2>
+
+        <input type="date" id="attendanceDate">
+
+        <input type="text" id="searchInput"
+               placeholder="Search student..."
+               oninput="displayStudents()">
+
+        <div class="table-wrapper">
+            <table>
+                <thead>
+                    <tr>
+                        <th>Roll No</th>
+                        <th>Name</th>
+                        <th>Department</th>
+                        <th>Attendance</th>
+                        <th>Action</th>
+                    </tr>
+                </thead>
+                <tbody id="studentTable"></tbody>
+            </table>
+        </div>
+    </section>
+
+    <section class="card">
+        <h2>Attendance History</h2>
+        <div class="table-wrapper">
+            <table>
+                <thead>
+                    <tr>
+                        <th>Roll No</th>
+                        <th>Name</th>
+                        <th>Date</th>
+                        <th>Status</th>
+                    </tr>
+                </thead>
+                <tbody id="historyTable"></tbody>
+            </table>
+        </div>
+    </section>
+
+</div>
+
+<footer>
+    <p>Student Attendance Management System | Mini Project</p>
+</footer>
+
+<script src="script.js"></script>
+</body>
+</html>
